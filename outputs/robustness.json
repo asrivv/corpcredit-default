@@ -1,0 +1,20 @@
+{
+  "seeds": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "auc_full_mean": 0.8274882878440408,
+  "auc_full_sd": 0.027776855125204482,
+  "auc_momentum_mean": 0.8119318636658786,
+  "auc_momentum_sd": 0.03241004084366671,
+  "auc_static_mean": 0.5415952551576343,
+  "auc_static_sd": 0.06504417595929232,
+  "auc_seed7_ci95": [
+    0.8373173565093058,
+    0.8975011966541094
+  ],
+  "recovery_ordering_holds_all_seeds": true,
+  "recovery_model_beats_baseline_all_seeds": true
+}

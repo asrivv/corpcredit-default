@@ -1,0 +1,22 @@
+{
+  "mae_model": 0.06387869996992733,
+  "mae_seniority_baseline": 0.07311329179853569,
+  "mean_recovery_by_seniority": {
+    "secured": 0.5413107142857143,
+    "senior_unsecured": 0.3277225,
+    "subordinated": 0.11268387096774193
+  },
+  "n_obs": 417,
+  "train_columns": [
+    "debt_ebitda",
+    "interest_coverage",
+    "ebitda_margin",
+    "re_to_assets",
+    "equity_to_debt",
+    "spread_at_default",
+    "face_mm",
+    "seniority_secured",
+    "seniority_senior_unsecured",
+    "seniority_subordinated"
+  ]
+}

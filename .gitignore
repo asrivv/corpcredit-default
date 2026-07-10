@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.db
+data/*.csv
+# regenerable artifacts -- keep the pngs + metrics for the readme, skip the rest
+outputs/*.csv
+outputs/*model*.json
+.pytest_cache/
+.DS_Store
